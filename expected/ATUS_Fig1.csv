@@ -1,0 +1,17 @@
+Series,Estimate,Lower 95% CI,Upper 95% CI
+"1718 Stabilized Paid leave, flexible hours",6.97,5.83,8.1
+"1718 Stabilized Paid leave, no flexible hours",10.49,8.91,12.06
+1718 Stabilized Schedule gap with paid leave,3.52,1.53,5.51
+"1718 Stabilized No paid leave, flexible hours",7.04,5.76,8.32
+"1718 Stabilized No paid leave, no flexible hours",10.6,8.41,12.78
+1718 Stabilized Schedule gap with no paid leave,3.56,1.04,6.09
+"2425 Stabilized Paid leave, flexible hours",6.15,5.14,7.16
+"2425 Stabilized Paid leave, no flexible hours",10.17,8.78,11.57
+2425 Stabilized Schedule gap with paid leave,4.02,2.11,5.93
+"2425 Stabilized No paid leave, flexible hours",7.61,5.3,9.92
+"2425 Stabilized No paid leave, no flexible hours",11.25,8.82,13.68
+2425 Stabilized Schedule gap with no paid leave,3.64,0.35,6.93
+1718 Stabilized home option Gap with home option,4.22,0.25,8.19
+2425 Stabilized home option Gap with home option,4.18,1.12,7.23
+1718 Stabilized home option Gap without home option,2.98,0.84,5.11
+2425 Stabilized home option Gap without home option,4.08,1.8,6.36
